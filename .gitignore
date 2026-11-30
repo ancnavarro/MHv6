@@ -1,0 +1,11 @@
+# NetBeans build & private files
+build/
+dist/
+nbproject/private/
+
+# Compiled Java files
+*.class
+*.jar.bak
+
+# macOS
+.DS_Store
